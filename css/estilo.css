@@ -1,0 +1,54 @@
+/* Centraliza a calculadora na tela */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+/* Corpo principal da calculadora */
+.calculator {
+    background-color: #ff9f1c; /* Laranja de fundo */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    width: 300px;
+}
+
+/* Tela de exibição dos números */
+.display {
+    background-color: #111;
+    color: #fff;
+    font-size: 2rem;
+    text-align: right;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    min-height: 50px;
+}
+
+/* Grade que organiza os botões em 4 colunas */
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+/* Estilo padrão de todos os botões */
+button {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+/* Efeito ao passar o mouse nos botões */
+button:hover {
+    background-color: #333;
+}
